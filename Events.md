@@ -38,6 +38,12 @@ Here is the list of built-in events SmartTodo provide:
 
 ⚠️ Please see warning from the `pull_request_close` event above.
 
+##### Example
+```ruby
+# TODO(on: issue_close('rails', 'rails', 33521), to: '...')
+# TODO(on: issue_close('rails', 'sprockets', 45678), to: '...')
+```
+
 ----------------------------
 
 #### :octocat: gem_release
