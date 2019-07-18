@@ -13,7 +13,7 @@ A SmartTodo starts with the keyword `TODO` followed by `()`, just like regular r
 
 #### `on`
 The `on` keyword is used to define the event associated with this TODO task. Events are what makes your TODO to expire and be reminded about it.
-SmartTodo has few built-in useful events, you can check out the list [here]().
+SmartTodo has few built-in useful events, you can check out the list [here](https://github.com/Shopify/smart_todo/wiki/Events).
 
 You can define multiple events for your TODO. In such case, if **any** of the event is met, your TODO will be considered as expired.
 To define multiple events you simply have to add more `on` keywords.
