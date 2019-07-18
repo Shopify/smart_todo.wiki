@@ -18,7 +18,7 @@ Refer to your CI provider documentation to know how to setup a schedule.
 
 #### Secrets ⏲
 
-SmartTodo also needs a Slack token in order to send message to TODO assignees. Refer to the [Slack Token page](page) to know how to get a Slack token with the needed scopes.
+SmartTodo also needs a Slack token in order to send message to TODO assignees. Refer to the [Slack Token page](https://github.com/Shopify/smart_todo/wiki/Slack-Token) to know how to get a Slack token with the needed scopes.
 
 You have two ways to provide the SmartTodo CLI the token.
 
