@@ -1,4 +1,4 @@
-⚠️ SmartTodo will **not run** if the `ENABLE_SMART_TODO` environment variable does not exist. Please read the [Setup CI page](http) to understand why.
+⚠️ SmartTodo will **not run** if the `ENABLE_SMART_TODO` environment variable does not exist. Please read the [Setup CI page](https://github.com/Shopify/smart_todo/wiki/Setup-CI) to understand why.
 
 ***
 
