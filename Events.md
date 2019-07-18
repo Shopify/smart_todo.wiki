@@ -46,7 +46,7 @@ Here is the list of built-in events SmartTodo provide:
 
 ----------------------------
 
-#### :octocat: gem_release
+#### 💎gem_release
 
 `gem_release` will expire your TODO when a gem is released on RubyGem to a specific version. This event expects the name of the gem and the version(s) specifiers. The version specifier syntax are the exact same as what you are used to from the Gemfile.
 
