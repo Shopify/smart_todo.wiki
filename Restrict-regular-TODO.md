@@ -8,6 +8,8 @@ require:
   - smart_todo_cop
 ```
 
+Refer to the [RuboCop doc](https://rubocop.readthedocs.io/en/latest/extensions/#loading-extensions) in case you have issues loading the extension.
+
 ***
 
 After doing this, regular TODO comments will be reported and RuboCop will warn the user.
