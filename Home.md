@@ -29,4 +29,8 @@ Library::ImportantClass.prepend(MonkeyPatch)
 
 When the Pull Request `#32` is gonna get merged, SmartTodo will send a Slack message to the assigned user, letting him know the TODO is ready to be addressed. If for some reasons, the TODO assignee is no longer part of your organisation, the Slack message will be send to a fallback channel of your choice (configurable with the command line)
 
+<p align="center">
+<img width="600" alt="Screenshot 2019-07-19 at 02 14 51" src="https://user-images.githubusercontent.com/8122246/61500328-05aa1a80-a9cb-11e9-8d02-afcd9e2e4a16.png">
+</p>
+
 Head to the [Syntax page](https://github.com/Shopify/smart_todo/wiki/Syntax) to know how to write a SmartTodo.
