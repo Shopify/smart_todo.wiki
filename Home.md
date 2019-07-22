@@ -23,7 +23,8 @@ end
 # With SmartTodo
 #
 # TODO(on: pull_request_close('johncena', 'library', 32), to: 'user@example.com')
-#   Library has a bug in version 2.3, we proposed a fix upstream but are waiting for the maintainer to accept it.
+#   Library has a bug in version 2.3, we proposed a fix upstream but are waiting for the
+#   maintainer to accept it.
 Library::ImportantClass.prepend(MonkeyPatch)
 ```
 
