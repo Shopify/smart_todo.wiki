@@ -1,5 +1,3 @@
-***
-
 You can run the SmartTodo command line by executing this in your shell
 ```
 $ bundle exec smart_todo --help
