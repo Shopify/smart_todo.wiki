@@ -1,14 +1,13 @@
-⚠️ SmartTodo will **not run** if the `ENABLE_SMART_TODO` environment variable does not exist. Please read the [Setup CI page](https://github.com/Shopify/smart_todo/wiki/Setup-CI) to understand why.
-
 ***
 
 You can run the SmartTodo command line by executing this in your shell
 ```
-$ ENABLE_SMART_TODO=1 bundle exec smart_todo --help
+$ bundle exec smart_todo --help
 
 Usage: smart_todo [options] file_or_path1 file_or_path2 ...
         --slack_token TOKEN
         --fallback_channel CHANNEL
+        --dispatcher DISPATCHER
 ```
 
 The command line requires two arguments: 
