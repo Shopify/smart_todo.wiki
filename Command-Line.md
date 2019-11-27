@@ -37,4 +37,9 @@ ENABLE_SMART_TODO=1 bundle exec smart_todo my_lib/ --fallback_channel '#general'
 SMART_TODO_SLACK_TOKEN=abc ENABLE_SMART_TODO=1 bundle exec smart_todo --fallback_channel '#general'
 ```
 
+4. Run TODO on multiple files/directories
+```sh
+ENABLE_SMART_TODO=1 bundle exec smart_todo Gemfile app/ file.rb --fallback_channel '#general' --slack_token 'abc'
+```
+
 SmartTodo is meant to be run on your CI alongside your tests. To know how set it up, please read the [Setup CI page](http)
