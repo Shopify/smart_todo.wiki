@@ -27,7 +27,7 @@ To define multiple events you simply have to add more `on` keywords.
 
 The `to` keyword is to assign a user to the TODO. It expects either the **full email address** of the Slack user, or a Slack channel. **You can't provide the nickname of the Slack user**.
 
-```
+```ruby
 # TODO(on: date('2019-18-01'), to: 'slackuser@shopify.com`)
 #   Associated comment
 
@@ -37,7 +37,7 @@ The `to` keyword is to assign a user to the TODO. It expects either the **full e
 
 The `to` keyword can also be used multiple times in the same TODO to send notifications to multiple Slack channels or users:
 
-```
+```ruby
 # TODO(on: date('2019-18-01'), to: 'slackuser1@shopify.com`, to: 'slackuser2@shopify.com`, to: '#general`)
 #   Associated comment
 ```
