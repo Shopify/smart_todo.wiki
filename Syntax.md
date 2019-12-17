@@ -32,7 +32,14 @@ The `to` keyword is to assign a user to the TODO. It expects either the **full e
 #   Associated comment
 
 # TODO(on: date('2019-18-01'), to: '#general`)
-#   Associated comment 
+#   Associated comment
+```
+
+The `to` keyword can also be used multiple times in the same TODO to send notifications to multiple Slack channels or users:
+
+```
+# TODO(on: date('2019-18-01'), to: 'slackuser1@shopify.com`, to: 'slackuser2@shopify.com`, to: '#general`)
+#   Associated comment
 ```
 
 #### Associated comment
