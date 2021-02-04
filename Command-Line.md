@@ -42,4 +42,4 @@ SMART_TODO_SLACK_TOKEN=abc ENABLE_SMART_TODO=1 bundle exec smart_todo --fallback
 ENABLE_SMART_TODO=1 bundle exec smart_todo Gemfile app/ file.rb --fallback_channel '#general' --slack_token 'abc'
 ```
 
-SmartTodo is meant to be run on your CI alongside your tests. To know how set it up, please read the [Setup CI page](http)
+SmartTodo is meant to be run on your CI alongside your tests. To know how set it up, please read the [Setup CI page](https://github.com/Shopify/smart_todo/wiki/Setup-CI)
