@@ -10,8 +10,8 @@ Here is the list of built-in events SmartTodo provide:
 ```ruby
 # TODO(on: date('2019-08-07'), to: '...')
 # TODO(on: date('2019/08/02'), to: '...')
-# TODO(on: date('2019-08-02 16:54:00', to: '...')
-# TODO(on: date('2019-08-02 16:54:00 +0000', to: '...')
+# TODO(on: date('2019-08-02 16:54:00'), to: '...')
+# TODO(on: date('2019-08-02 16:54:00 +0000'), to: '...')
 ```
 
 -----------------------------
