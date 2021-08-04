@@ -1,5 +1,3 @@
-ℹ️ If you are a Shopify employee and want to enable SmartTodo in one of Shopify's project, you don't need a Slack token to use the tool. Your CI will get one automatically.
-
 ℹ️ If you already have a personal Slack bot in your Slack workspace, all you need to do is to make sure the bot has these permissions. You can skip the rest of this guide.
 
 1. `users:read`
