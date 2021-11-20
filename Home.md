@@ -34,4 +34,4 @@ When the Pull Request `#32` is merged, SmartTodo will send a Slack message to th
 <img width="600" alt="Screenshot 2019-07-19 at 02 14 51" src="https://user-images.githubusercontent.com/8122246/61500328-05aa1a80-a9cb-11e9-8d02-afcd9e2e4a16.png">
 </p>
 
-Head to the [Syntax page](https://github.com/Shopify/smart_todo/wiki/Syntax) to know how to write a SmartTodo.
+Head to the [Syntax page](https://github.com/Shopify/smart_todo/wiki/Syntax) to learn how to write a SmartTodo.
