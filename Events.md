@@ -1,10 +1,10 @@
-ℹ️Events are what makes your TODO to expire and be reminded about it.
+ℹ️Events are what causes your TODO to expire and be reminded about it.
 
-Here is the list of built-in events SmartTodo provide:
+Here is the list of built-in events SmartTodo provides:
 
 #### 🕐date
 
-`date` will expire your TODO on a specific date and time. This event expects one `String` argument and needs to be a correctly formatted date (parsable by `Time.parse`).
+`date` will expire your TODO on a specific date and time. This event expects one `String` argument and needs to be a correctly formatted date (parseable by `Time.parse`).
 
 ##### Example
 ```ruby
@@ -18,7 +18,7 @@ Here is the list of built-in events SmartTodo provide:
 
 #### :octocat: pull_request_close
 
-`pull_request_close` will expire your TODO when a **GitHub** Pull Request is closed. This event expects three arguments. In order: The organisation name, the repository name, the PR number.
+`pull_request_close` will expire your TODO when a **GitHub** Pull Request is closed. This event expects three arguments. In order: The organization name, the repository name, and the PR number.
 
 
 ⚠️ If the repository is **private**, you'll need to expose a GitHub token in the environment with the `repo` scope.
@@ -36,7 +36,7 @@ Here is the list of built-in events SmartTodo provide:
 
 `issue_close` will expire your TODO when a **GitHub** issue is closed. This event expects the exact same arguments as the `pull_request_close` above.
 
-⚠️ Please see warning from the `pull_request_close` event above.
+⚠️ Please see the warning from the `pull_request_close` event above.
 
 ##### Example
 ```ruby
@@ -48,14 +48,14 @@ Here is the list of built-in events SmartTodo provide:
 
 #### 💎gem_release
 
-`gem_release` will expire your TODO when a gem is released on RubyGem to a specific version. This event expects the name of the gem and the version(s) specifiers. The version specifier syntax are the exact same as what you are used to from the Gemfile.
+`gem_release` will expire your TODO when a gem is released on RubyGems.org with a specific version. This event expects the name of the gem and the version(s) specifiers. The version specifier syntax are the exact same as what you are used to from the Gemfile.
 
 ##### Example
 ```ruby
 # Expire your TODO when Rails 6.0 is released
 # TODO(on: gem_release('rails', '6.0'), to: '...')  
 
-# Expire your TODO when Rails get a new release in the 5.x.x series
+# Expire your TODO when Rails gets a new release in the 5.x.x series
 # TODO(on: gem_release('rails', '> 5.2', '< 6'), to: '...')
 
 # See the explanation of `~>` https://guides.rubygems.org/patterns/#pessimistic-version-constraint
@@ -71,12 +71,12 @@ Here is the list of built-in events SmartTodo provide:
 # Expire your TODO when Rails 6.0 is released
 # TODO(on: gem_bump('rails', '6.0'), to: '...')  
 
-# Expire your TODO when Rails get a new release in the 5.x.x series
+# Expire your TODO when Rails gets a new release in the 5.x.x series
 # TODO(on: gem_bump('rails', '> 5.2', '< 6'), to: '...')
 
 # See the explanation of `~>` https://guides.rubygems.org/patterns/#pessimistic-version-constraint
 # TODO(on: gem_bump('rails', '~> 6.1'), to: '...')
 ```
 
-More built-in event will be added as this gem mature and support for writing your own events will be added soon
+More built-in events will be added as this gem matures and support for writing your own events will be added soon.
 
