@@ -1,8 +1,8 @@
 ### Summary
 _SmartTodo_ is a gem designed to enhance regular `TODO` comments in your codebase.
 
-There is a multitude of reasons to write TODO comments in your code and I think it's a good practice. The problem is that they tend to become stale and can be easily forgotten by their original authors.
-Furthermore, if the original author leaves your organisation, there is a high chance that the TODO they wrote will remain in your codebase for longer than it should.
+There are a multitude of reasons to write TODO comments in your code and it's a good practice. The problem is that they tend to become stale and can be easily forgotten by their original authors.
+Furthermore, if the original author leaves your organization, there is a high chance that the TODO they wrote will remain in your codebase for longer than it should.
 
 ----------------------------------
 
