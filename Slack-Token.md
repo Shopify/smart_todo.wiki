@@ -4,6 +4,8 @@
 
 1. `users:read`
 2. `users:read.email`
+3. `chat:write`
+4. `chat:write:public`
 
 
 #### Get a Slack token
