@@ -1,3 +1,5 @@
+ℹ️ If you are a Shopify employee and you'd like to use this for an internal Shopify project, please reach out in the `#ruby-and-rails-infra` channel for instructions.
+
 ℹ️ If you already have a personal Slack bot in your Slack workspace, all you need to do is to make sure the bot has these permissions. You can skip the rest of this guide.
 
 1. `users:read`
