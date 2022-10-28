@@ -55,9 +55,3 @@ You can add as many comment lines as you want as long as they are indented.
 #   Another comment
 #   And another one ...
 ```
-
---------------------------
-
-An example of a Slack message you'll receive once one of your TODO comes to expiration.
-
-![](https://user-images.githubusercontent.com/8122246/61493870-f5874080-a9b4-11e9-96e9-5da1b6c0b3f9.png)
