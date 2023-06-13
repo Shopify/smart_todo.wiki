@@ -1,8 +1,8 @@
-ℹ️Events are what causes your TODO to expire and be reminded about it.
+ℹ️ Events are what causes your TODO to expire and be reminded about it.
 
 Here is the list of built-in events SmartTodo provides:
 
-#### 🕐date
+#### 🕐 date
 
 `date` will expire your TODO on a specific date and time. This event expects one `String` argument and needs to be a correctly formatted date (parseable by `Time.parse`).
 
@@ -46,7 +46,7 @@ Here is the list of built-in events SmartTodo provides:
 
 ----------------------------
 
-#### 💎gem_release
+#### 💎 gem_release
 
 `gem_release` will expire your TODO when a gem is released on RubyGems.org with a specific version. This event expects the name of the gem and the version(s) specifiers. The version specifier syntax are the exact same as what you are used to from the Gemfile.
 
@@ -62,7 +62,9 @@ Here is the list of built-in events SmartTodo provides:
 # TODO(on: gem_release('rails', '~> 6.1'), to: '...')
 ```
 
-#### 💎gem_bump
+-------------------
+
+#### 💎 gem_bump
 
 `gem_bump` will expire your TODO when a gem inside your Gemfile.lock snapshot gets updated to a specific version. This event expects the name of the gem and the version(s) specifiers. The version specifier syntax are the exact same as what you are used to from the Gemfile.
 
@@ -77,6 +79,19 @@ Here is the list of built-in events SmartTodo provides:
 # See the explanation of `~>` https://guides.rubygems.org/patterns/#pessimistic-version-constraint
 # TODO(on: gem_bump('rails', '~> 6.1'), to: '...')
 ```
+
+-------------
+
+#### 💎 ruby_version
+
+`ruby_version` will expire your TODO when the current Ruby version fulfill the requirements.
+
+##### Example
+# Expire your TODO when Ruby 3.3 is used
+# TODO(on: ruby_version(">= 3.3.0"), to: '...') 
+
+
+-------------
 
 More built-in events will be added as this gem matures and support for writing your own events will be added soon.
 
