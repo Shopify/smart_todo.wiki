@@ -87,8 +87,10 @@ Here is the list of built-in events SmartTodo provides:
 `ruby_version` will expire your TODO when the current Ruby version fulfill the requirements.
 
 ##### Example
+```ruby
 # Expire your TODO when Ruby 3.3 is used
-# TODO(on: ruby_version(">= 3.3.0"), to: '...') 
+# TODO(on: ruby_version(">= 3.3.0"), to: '...')
+```
 
 
 -------------
