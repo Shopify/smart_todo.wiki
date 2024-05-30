@@ -28,17 +28,17 @@ To define multiple events you simply have to add more `on` keywords.
 The `to` keyword is to assign a user to the TODO. It expects either the **full email address** of the Slack user, or a Slack channel. **You can't provide the nickname of the Slack user**.
 
 ```ruby
-# TODO(on: date('2019-01-18'), to: 'slackuser@shopify.com`)
+# TODO(on: date('2019-01-18'), to: 'slackuser@shopify.com')
 #   Associated comment
 
-# TODO(on: date('2019-01-18'), to: '#general`)
+# TODO(on: date('2019-01-18'), to: '#general')
 #   Associated comment
 ```
 
 The `to` keyword can also be used multiple times in the same TODO to send notifications to multiple Slack channels or users:
 
 ```ruby
-# TODO(on: date('2019-01-18'), to: 'slackuser1@shopify.com`, to: 'slackuser2@shopify.com`, to: '#general`)
+# TODO(on: date('2019-01-18'), to: 'slackuser1@shopify.com', to: 'slackuser2@shopify.com', to: '#general')
 #   Associated comment
 ```
 
@@ -50,7 +50,7 @@ To add a comment as part of your TODO, it has to be indented **2** spaces below 
 You can add as many comment lines as you want as long as they are indented.
 
 ```ruby
-# TODO(on: date('2019-01-18'), to: 'slackuser@shopify.com`)
+# TODO(on: date('2019-01-18'), to: 'slackuser@shopify.com')
 #   Associated comment
 #   Another comment
 #   And another one ...
