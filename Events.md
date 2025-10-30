@@ -12,6 +12,9 @@ Here is the list of built-in events SmartTodo provides:
 # TODO(on: date('2019/08/02'), to: '...')
 # TODO(on: date('2019-08-02 16:54:00'), to: '...')
 # TODO(on: date('2019-08-02 16:54:00 +0000'), to: '...')
+
+# With optional context attribute to link to a GitHub issue
+# TODO(on: date('2025-02-01'), to: 'team@example.com', context: "shopify/smart_todo#108")
 ```
 
 -----------------------------
@@ -28,6 +31,9 @@ Here is the list of built-in events SmartTodo provides:
 ```ruby
 # TODO(on: pull_request_close('rails', 'rails', 5431), to: '...')
 # TODO(on: pull_request_close('rails', 'sprockets', 2233), to: '...')
+
+# With optional context attribute to link to a related issue
+# TODO(on: pull_request_close('shopify', 'app', 1234), to: 'team@example.com', context: "shopify/app#5678")
 ```
 
 ----------------------------
@@ -42,6 +48,9 @@ Here is the list of built-in events SmartTodo provides:
 ```ruby
 # TODO(on: issue_close('rails', 'rails', 33521), to: '...')
 # TODO(on: issue_close('rails', 'sprockets', 45678), to: '...')
+
+# With optional context attribute to link to a related issue
+# TODO(on: issue_close('shopify', 'app', 100), to: 'dev@example.com', context: "shopify/app#999")
 ```
 
 ----------------------------
@@ -60,6 +69,9 @@ Here is the list of built-in events SmartTodo provides:
 
 # See the explanation of `~>` https://guides.rubygems.org/patterns/#pessimistic-version-constraint
 # TODO(on: gem_release('rails', '~> 6.1'), to: '...')
+
+# With optional context attribute to link to a GitHub issue
+# TODO(on: gem_release('rails', '> 7.2'), to: 'dev@example.com', context: "rails/rails#456")
 ```
 
 -------------------
@@ -78,6 +90,9 @@ Here is the list of built-in events SmartTodo provides:
 
 # See the explanation of `~>` https://guides.rubygems.org/patterns/#pessimistic-version-constraint
 # TODO(on: gem_bump('rails', '~> 6.1'), to: '...')
+
+# With optional context attribute to link to a GitHub issue
+# TODO(on: gem_bump('activerecord', '> 7.0'), to: 'team@example.com', context: "shopify/app#789")
 ```
 
 -------------
@@ -90,6 +105,9 @@ Here is the list of built-in events SmartTodo provides:
 ```ruby
 # Expire your TODO when Ruby 3.3 is used
 # TODO(on: ruby_version(">= 3.3.0"), to: '...')
+
+# With optional context attribute to link to a GitHub issue
+# TODO(on: ruby_version('>= 3.3'), to: 'team@example.com', context: "ruby/ruby#123")
 ```
 
 
@@ -97,3 +115,6 @@ Here is the list of built-in events SmartTodo provides:
 
 More built-in events will be added as this gem matures and support for writing your own events will be added soon.
 
+---
+
+**Note:** All events support an optional `context` attribute that can link to a GitHub issue for additional context. Use the format `context: "org/repo#issue_number"`. When the TODO is triggered, the notification will include information about the linked issue.
